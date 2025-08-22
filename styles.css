@@ -1,0 +1,100 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: contain;
+    padding: 20px;
+    background-color: #f8f9fa;
+}
+
+.card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2c3e50;
+    height: 50px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+}
+
+.precio {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #198754;
+}
+
+.descuento {
+    font-size: 0.9rem;
+    color: #dc3545;
+    text-decoration: line-through;
+}
+
+.rating {
+    background-color: #ffc107;
+    color: #000;
+    padding: 2px 8px;
+    border-radius: 15px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.stock {
+    font-size: 0.9rem;
+}
+
+.stock-disponible {
+    color: #198754;
+}
+
+.stock-bajo {
+    color: #fd7e14;
+}
+
+.stock-agotado {
+    color: #dc3545;
+}
+
+.badge-categoria {
+    background: linear-gradient(to right, #3494E6, #EC6EAD);
+    color: white;
+}
+
+.loading-spinner {
+    display: inline-block;
+    width: 80px;
+    height: 80px;
+}
+
+.loading-spinner:after {
+    content: " ";
+    display: block;
+    width: 64px;
+    height: 64px;
+    margin: 8px;
+    border-radius: 50%;
+    border: 6px solid #3494E6;
+    border-color: #3494E6 transparent #3494E6 transparent;
+    animation: loading-spinner 1.2s linear infinite;
+}
+
+@keyframes loading-spinner {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
